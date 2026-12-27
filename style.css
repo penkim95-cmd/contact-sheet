@@ -48,6 +48,7 @@ details { border-bottom: 1px solid var(--line); padding: 16px 0; }
 details:first-child { padding-top: 0; }
 summary { cursor: pointer; font-weight: 500; }
 details p { margin-top: 8px; max-width: 64ch; }
+.links { list-style: none; padding: 0; } .links li + li { margin-top: 12px; }
 footer { border-top: 1px solid var(--line); padding: 32px 0 48px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 footer p { flex-basis: 100%; }
